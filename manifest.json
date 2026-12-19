@@ -1,10 +1,10 @@
 {
   "site_version": "0.3",
-  "generated_at": "2026-12-18T11:00:51.055323+00:00",
-  "pairs": 99,
+  "generated_at": "2026-12-19T11:01:01.297234+00:00",
+  "pairs": 101,
   "same_bet_pairs": 0,
-  "tradeable_pairs": 72,
-  "pairs_with_quotes": 99,
+  "tradeable_pairs": 74,
+  "pairs_with_quotes": 101,
   "legal_states": 51,
   "comparison_rows": 15
 }
