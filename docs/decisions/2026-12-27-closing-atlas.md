@@ -30,9 +30,11 @@ number from it should be quoted.
 - [ ] Merge #126, the day-90 record. It reads NO-GO.
 - [ ] Settle #127: merge it as a record of the withdrawn trial, or close it.
 - [ ] Run the last backup, stop the ten `com.atlas.*` jobs and remove the folder from the Mac.
-- [ ] samebetornot.com and verifiedfees.com: take both down. Their pages say they are checked
-  or rebuilt nightly, which stops being true when the jobs stop.
-- [ ] Let both domains lapse, or keep them on purpose. Turn off auto-renew if they lapse.
+- [ ] Park samebetornot.com and verifiedfees.com (owner's call, 2026-12-27): one page saying the
+  site is closed, published after the jobs stop so the nightly build can't overwrite it. Their
+  pages say they are checked or rebuilt nightly, which stops being true then.
+- [ ] Keep both domains for the year already paid (bought 2026-09-04 and 2026-09-08) and turn off
+  auto-renew.
 - [ ] Cancel the venue API keys and the Search Console service account key.
 
 ## Where things are
